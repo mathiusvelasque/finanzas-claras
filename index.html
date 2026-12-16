@@ -878,7 +878,9 @@ function showWelcome() {
   <p class="muted" style="font-size:12px;text-align:center;margin-top:16px">🔒 Tus datos se quedan en tu teléfono · Funciona sin internet</p>`;
 }
 function showOnboard() {
+  $('appRoot').classList.add('hidden');
   const w = $('welcome');
+  w.classList.remove('hidden');
   w.innerHTML = `<button class="back" onclick="showWelcome()">‹ Volver</button>
   <h1 style="font-size:26px;margin-top:8px">¿Cómo vas a usar la app?</h1>
   <div class="stack" style="margin-top:16px">
